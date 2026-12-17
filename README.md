@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14162e,100:3b3685&height=210&section=header&text=Siddhi%20Hiralkar&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=B.Tech%20CSE%20(AI%20%26%20ML)%20%E2%80%A2%20ML%20%26%20Full-Stack%20Projects&descSize=18&descAlignY=60" alt="Siddhi Hiralkar, B.Tech CSE (AI and ML)" />
+  <img width="100%" src="banner.svg" alt="Siddhi Hiralkar, B.Tech CSE (AI and ML)" />
 </p>
 
 <p align="center">
@@ -60,3 +60,4 @@ Hi there! 👋 I'm a final-year **B.Tech CSE (AI & ML)** student at Deogiri Inst
     <img src="https://img.shields.io/badge/Email-hiralkarsiddhi04%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+
