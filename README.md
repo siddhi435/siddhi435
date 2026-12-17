@@ -1,6 +1,6 @@
-<p align="center">
-  <img width="100%" src="banner.svg" alt="Siddhi Hiralkar, B.Tech CSE (AI and ML)" />
-</p>
+<h1 align="center">Siddhi Hiralkar</h1>
+
+<p align="center">B.Tech CSE (AI &amp; ML) • ML &amp; Full-Stack Projects</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+ML-powered+apps;Building+full-stack+projects;Final-year+AI+%26+ML+student" alt="Building ML-powered apps and full-stack projects" />
